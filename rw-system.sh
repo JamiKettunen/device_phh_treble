@@ -335,6 +335,12 @@ changeKeylayout() {
         changed=true
     fi
 
+    if getprop ro.vendor.build.fingerprint | grep -q -e Xelex/Xelex10_Ultra; then
+        cp /system/phh/zinwa-q25-keyboard.kl /mnt/phh/keylayout/zinwa-q25-keyboard.kl
+        chmod 0644 /mnt/phh/keylayout/zinwa-q25-keyboard.kl
+        changed=true
+    fi
+
     if [ "$changed" = true ]; then
         mount -o bind /mnt/phh/keylayout /system/usr/keylayout
         restorecon -R /system/usr/keylayout

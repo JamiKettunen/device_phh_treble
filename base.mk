@@ -135,6 +135,7 @@ PRODUCT_COPY_FILES += \
     device/phh/treble/files/bv9500plus-mtk-kpd.kl.raw:system/phh/bv9500plus-mtk-kpd.kl \
     device/phh/treble/files/moto-liber-gpio-keys.kl.raw:system/phh/moto-liber-gpio-keys.kl \
     device/phh/treble/files/tecno-touchpanel.kl.raw:system/phh/tecno-touchpanel.kl \
+    device/phh/treble/files/zinwa-q25-keyboard.kl.raw:system/phh/zinwa-q25-keyboard.kl \
     device/phh/treble/files/samsung-sec_e-pen.idc:system/usr/idc/sec_e-pen.idc \
     device/phh/treble/files/rosemary-excluded-input-devices.xml:system/phh/rosemary-excluded-input-devices.xml
 
